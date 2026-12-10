@@ -45,7 +45,7 @@ The raw files are not stored in this repository. See "Reproducing the analysis" 
 
 ## Method
 
-Data preparation is done in SQL with [DuckDB](https://duckdb.org/), so the whole pipeline can be reproduced locally for free.
+Data preparation was done in SQL with [DuckDB](https://duckdb.org/), so the whole pipeline can be reproduced locally for free.
 
 | Script | Purpose |
 |---|---|
@@ -112,8 +112,8 @@ DuckDB (SQL) · Tableau Public · USAspending.gov data
 
 ## Author
 
-[YOUR NAME] · [LinkedIn](https://www.linkedin.com/in/swatkinsjr/)
+[stephenwatkinsjr] · [LinkedIn](https://www.linkedin.com/in/swatkinsjr/)
 
 ## License
 
-Code is released under the [MIT License](LICENSE) (add a `LICENSE` file when you create the repository). The underlying data is public-domain U.S. government data from USAspending.gov.
+Code is released under the [MIT License](LICENSE). The underlying data is public-domain U.S. government data from USAspending.gov.
