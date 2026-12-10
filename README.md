@@ -112,7 +112,7 @@ DuckDB (SQL) · Tableau Public · USAspending.gov data
 
 ## Author
 
-[stephenwatkinsjr] · [LinkedIn](https://www.linkedin.com/in/swatkinsjr/)
+[[Stephen Watkins](https://github.com/stephenwatkinsjr)] · [LinkedIn](https://www.linkedin.com/in/swatkinsjr/)
 
 ## License
 
