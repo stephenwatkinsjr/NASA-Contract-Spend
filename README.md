@@ -4,7 +4,7 @@ An analysis of about **$101.5B in NASA prime contract obligations** across five 
 
 **[View the interactive dashboard on Tableau Public →](https://public.tableau.com/app/profile/stephen.watkins1958/viz/NASAContractSpendDashboard/NasaContractAwards1)**
 
-![NASA-Contract-Dashboard-Screencap](NASA-Contract-Spend/docs/NASA-Contract_Dashboard_Screencap.png)
+![NASA-Contract-Spend/docs/NASA-Contract_Dashboard_Screencap.png](https://github.com/stephenwatkinsjr/NASA-Contract-Spend/blob/b06b9199d92528d44ad99760c4268dac6115b119/docs/NASA-Contract-Dashboard-Screencap.png)
 
 > This is a personal project built entirely on public data from USAspending.gov. It is not affiliated with NASA and does not reflect the views of any employer.
 
